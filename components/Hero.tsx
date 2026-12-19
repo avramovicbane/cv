@@ -27,7 +27,7 @@ export default function Hero() {
             </p>
           </Reveal>
 
-          <Reveal immediate delay={80}>
+          <Reveal immediate soft delay={40}>
             <h1 className="mt-5 font-display text-[2.6rem] leading-[1.04] font-semibold tracking-tight text-balance text-ink sm:text-6xl lg:text-[4.25rem]">
               {hero.headlineStart}{" "}
               <span className="marker font-serif font-normal italic">{hero.headlineAccent}</span>
@@ -70,7 +70,7 @@ export default function Hero() {
           </Reveal>
         </div>
 
-        <Reveal immediate delay={200} className="relative mx-auto w-full max-w-md lg:max-w-none">
+        <Reveal immediate soft delay={120} className="relative mx-auto w-full max-w-md lg:max-w-none">
           <Stamp
             text={hero.stamp}
             className="absolute -top-10 -right-3 z-10 h-24 w-24 sm:-top-12 sm:-right-8 sm:h-28 sm:w-28"

@@ -284,7 +284,7 @@ export default function CaseStudies() {
                 : "border-line bg-surface text-ink-2 hover:border-accent/50 hover:text-ink"
             }`}
           >
-            <span className="font-mono text-xs opacity-60">0{i + 1}</span>
+            <span className="font-mono text-xs opacity-80">0{i + 1}</span>
             {t.label}
           </button>
         ))}

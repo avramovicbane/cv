@@ -69,7 +69,6 @@ function Lifecycle() {
                   type="button"
                   onClick={() => select(i)}
                   aria-current={i === active ? "step" : undefined}
-                  aria-label={s.step}
                   className="group flex flex-col items-center gap-3"
                 >
                   <span
@@ -106,9 +105,9 @@ function Lifecycle() {
           0{active + 1}
         </span>
         <div>
-          <h4 className="font-display text-xl font-semibold text-ink sm:text-2xl">
+          <h3 className="font-display text-xl font-semibold text-ink sm:text-2xl">
             {lifecycle[active].step}
-          </h4>
+          </h3>
           <p className="mt-2 max-w-2xl leading-relaxed text-ink-2">
             {lifecycle[active].body}
           </p>
@@ -182,7 +181,7 @@ function Sprint() {
           <p className="font-mono text-xs tracking-widest text-accent-ink uppercase">
             {fill(how.stepOf, { n: active + 1, count: sprint.length })}
           </p>
-          <h4 className="mt-2 font-display text-3xl font-semibold text-ink">{sprint[active].step}</h4>
+          <h3 className="mt-2 font-display text-3xl font-semibold text-ink">{sprint[active].step}</h3>
           <p className="mt-3 max-w-md text-lg leading-relaxed text-ink-2">{sprint[active].body}</p>
         </div>
         <ul className="mt-8 flex flex-wrap gap-2">

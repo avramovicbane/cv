@@ -12,11 +12,14 @@ export default function Reveal({
   delay = 0,
   className = "",
   immediate = false,
+  soft = false,
 }: {
   children: React.ReactNode;
   delay?: number;
   className?: string;
   immediate?: boolean;
+  /** With `immediate`: start faintly visible, for the page's largest content. */
+  soft?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
@@ -41,7 +44,7 @@ export default function Reveal({
 
   if (immediate) {
     return (
-      <div className={`animate-rise ${className}`} style={{ animationDelay: `${delay}ms` }}>
+      <div className={`${soft ? "animate-rise-soft" : "animate-rise"} ${className}`} style={{ animationDelay: `${delay}ms` }}>
         {children}
       </div>
     );
