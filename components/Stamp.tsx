@@ -11,7 +11,7 @@ export default function Stamp({ text, className = "" }: { text: string; classNam
         </defs>
         <text fill="currentColor" fontSize="9.6" fontWeight="700" letterSpacing="1.6" fontFamily="var(--font-sans)">
           <textPath href="#stamp-circle" textLength="270">
-            {text}
+            {text.replace(/ /g, "\u2002")}
           </textPath>
         </text>
       </svg>

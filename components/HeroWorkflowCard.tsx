@@ -91,53 +91,58 @@ export default function HeroWorkflowCard() {
       </div>
 
       <div className="pop-card relative overflow-hidden rounded-2xl">
-        <div className="flex items-center justify-between border-b border-line px-5 py-3.5">
-          <div className="flex items-center gap-2">
+        <div className="flex items-center border-b border-line px-4 py-2.5">
+          <div className="flex items-center gap-1.5">
             <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
             <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
             <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
           </div>
-          <span className="font-mono text-[10px] tracking-wider text-muted uppercase">
-            {card.illustration}
-          </span>
         </div>
 
-        <div className="p-5 sm:p-6">
-          <div className="flex items-end justify-between gap-4">
-            <div>
+        <div className="px-5 pt-4 pb-3.5">
+          <div className="flex items-end gap-4">
+            <p className="font-display text-5xl leading-none font-semibold tracking-tight text-ink tabular-nums">
+              {days}
+            </p>
+            <div className="pb-0.5">
               <p className="text-xs font-medium text-muted">{card.title}</p>
-              <p className="mt-1 text-sm text-ink-2">{card.metric}</p>
-            </div>
-            <div className="text-right">
-              <p className="font-display text-6xl leading-none font-semibold tracking-tight text-ink tabular-nums">
-                {days}
-              </p>
-              <p className="mt-1 text-xs text-muted">{card.was}</p>
+              <p className="text-sm text-ink-2">{card.metric}</p>
+              <p className="text-xs text-muted">{card.was}</p>
             </div>
           </div>
+          <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
+            <div
+              className="h-full rounded-full bg-accent transition-[width] duration-200"
+              style={{ width: `${(days / 60) * 100}%` }}
+            />
+          </div>
 
-          <ol className="mt-6 space-y-2.5">
+          <ol className="mt-3.5">
             {STEPS.map((step, i) => {
               const state =
                 i < done ? "done" : i === done && started && !finished ? "active" : "todo";
               return (
                 <li
                   key={i}
-                  className={`flex items-center gap-3 rounded-xl border px-3.5 py-2.5 text-sm transition-all duration-300 ${
-                    state === "done"
-                      ? "border-line bg-surface-2/60 text-ink"
-                      : state === "active"
-                        ? "border-accent/40 bg-accent-soft text-ink"
-                        : "border-line/60 text-muted"
+                  className={`relative flex items-center gap-3 rounded-lg px-2 py-1.5 text-[13px] transition-colors duration-300 ${
+                    state === "active" ? "bg-accent-soft text-ink" : state === "done" ? "text-ink" : "text-muted"
                   }`}
                 >
+                  {i < STEPS.length - 1 && (
+                    <span
+                      aria-hidden
+                      className={`absolute top-[calc(50%+10px)] left-[18px] h-[calc(100%-20px)] w-px transition-colors duration-300 ${
+                        i < done ? "bg-good" : "bg-line"
+                      }`}
+                    />
+                  )}
                   <span
                     className={`relative flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition-colors duration-300 ${
                       state === "done"
                         ? "border-good bg-good text-surface"
                         : state === "active"
-                          ? "border-accent text-accent"
-                          : "border-line"
+                          ? "border-accent bg-surface text-accent"
+                          : "border-line bg-surface"
                     }`}
                   >
                     {state === "done" && <Check className="animate-pop-in h-3 w-3" />}
@@ -156,15 +161,20 @@ export default function HeroWorkflowCard() {
             })}
           </ol>
 
-          <button
-            type="button"
-            onClick={play}
-            className={`mt-5 text-xs font-medium text-accent-ink transition-opacity hover:underline ${
-              finished ? "opacity-100" : "pointer-events-none opacity-0"
-            }`}
-          >
-            {card.replay}
-          </button>
+          <div className="mt-2.5 flex items-center justify-between px-2">
+            <button
+              type="button"
+              onClick={play}
+              className={`text-xs font-medium text-accent-ink transition-opacity hover:underline ${
+                finished ? "opacity-100" : "pointer-events-none opacity-0"
+              }`}
+            >
+              {card.replay}
+            </button>
+            <span className="font-mono text-[10px] tracking-wider text-muted uppercase">
+              {card.illustration}
+            </span>
+          </div>
         </div>
       </div>
     </div>

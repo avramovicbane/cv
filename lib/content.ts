@@ -69,7 +69,7 @@ const en = {
       "I'm Bane. I own Selecta, an AI-powered CRM used by 4+ banks and 500+ active bank users — from the first demo to life after go-live.",
     ctaWork: "See my work",
     ctaContact: "Get in touch",
-    stamp: "PRODUCT OWNER ✦ AI FOR BANKS ✦ B2B SOFTWARE ✦ BELGRADE ✦ ",
+    stamp: "PRODUCT OWNER ✦ AI FOR BANKS ✦ B2B ✦ BELGRADE ✦ ",
   },
 
   card: {
@@ -492,7 +492,7 @@ const sr: Content = {
       "Ja sam Bane. Vodim Selectu, AI CRM koji koristi 4+ banke i 500+ aktivnih korisnika — od prvog demoa do života posle go-live-a.",
     ctaWork: "Pogledaj moj rad",
     ctaContact: "Javi se",
-    stamp: "PRODUCT OWNER ✦ AI ZA BANKE ✦ B2B SOFTVER ✦ BEOGRAD ✦ ",
+    stamp: "PRODUCT OWNER ✦ AI ZA BANKE ✦ B2B ✦ BEOGRAD ✦ ",
   },
 
   card: {
