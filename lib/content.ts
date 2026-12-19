@@ -23,6 +23,8 @@ export type Release = {
 
 type Stat = { prefix: string; value: number; suffix: string; label: string; detail: string };
 type Step = { step: string; body: string };
+type Phase = { label: string; detail: string; hard?: boolean; fix?: string };
+type OnbStat = { value: string; label: string };
 
 const en = {
   meta: {
@@ -34,7 +36,7 @@ const en = {
     pages: {
       work: {
         title: "Work",
-        description: "Two case studies from AI products for banks, and how I run a product day to day.",
+        description: "Three case studies from software for banks, and how I run a product day to day.",
       },
       career: {
         title: "Career",
@@ -162,7 +164,7 @@ const en = {
   },
 
   explore: [
-    { href: "/work/", title: "Work", body: "Two case studies, and the loops I run every day." },
+    { href: "/work/", title: "Work", body: "Three case studies, and the loops I run every day." },
     { href: "/career/", title: "Career", body: "Seven releases, from teaching to AI for banks." },
     { href: "/certificates/", title: "Certificates", body: "{total} finished, and what's next." },
   ],
@@ -172,7 +174,7 @@ const en = {
       eyebrow: "Work",
       title: "Outcomes, not",
       accent: "output.",
-      intro: "Two things I shipped for banks — flip each one between before and after.",
+      intro: "Three things I did for banks: two shipped features and how I take a bank live.",
     },
     labels: {
       tabs: "Case studies",
@@ -209,6 +211,28 @@ const en = {
       ],
       /** What steps 2 and 3 looked like before the feature. */
       manualSteps: ["Analyst reads statements & ledgers", "Analyst types the figures into Excel"],
+    },
+    onboarding: {
+      tab: "Taking a bank live",
+      problem:
+        "Every new bank brings its own data, systems and people. Data migration, integrations with the bank's systems and getting users to actually adopt the product are where onboarding slows down.",
+      approach:
+        "I run onboarding end to end and made it repeatable: reusable configuration templates, a shorter UAT, and train-the-trainer sessions for the bank's admins and key users, repeated as often as a bank needs. That's how I've taken 4+ banks from signed contract to go-live, each in 1–3 months.",
+      title: "From signed contract to go-live",
+      hard: "Hard part",
+      phases: [
+        { label: "Contract signed", detail: "Scope agreed with the bank" },
+        { label: "Configuration", detail: "Product set up for the bank's processes", fix: "Configuration templates" },
+        { label: "Data migration & integrations", detail: "Bank data moved, systems connected", hard: true },
+        { label: "UAT", detail: "The bank's users test before launch", fix: "Shorter UAT" },
+        { label: "Training & adoption", detail: "Admins and key users trained", hard: true, fix: "Train-the-trainer, repeated as needed" },
+        { label: "Go-live", detail: "Then I own escalations" },
+      ] as Phase[],
+      stats: [
+        { value: "4+", label: "banks taken live" },
+        { value: "1–3", label: "months, contract to go-live" },
+        { value: "1–2", label: "more modules added after go-live" },
+      ] as OnbStat[],
     },
     how: {
       title: "How I work: two loops, running all the time.",
@@ -457,7 +481,7 @@ const sr: Content = {
     pages: {
       work: {
         title: "Rad",
-        description: "Dve studije slučaja iz AI proizvoda za banke i kako svakodnevno vodim proizvod.",
+        description: "Tri studije slučaja iz softvera za banke i kako svakodnevno vodim proizvod.",
       },
       career: {
         title: "Karijera",
@@ -597,7 +621,7 @@ const sr: Content = {
   },
 
   explore: [
-    { href: "/work/", title: "Rad", body: "Dve studije slučaja i ciklusi koje vodim svakog dana." },
+    { href: "/work/", title: "Rad", body: "Tri studije slučaja i ciklusi koje vodim svakog dana." },
     { href: "/career/", title: "Karijera", body: "Sedam izdanja, od nastave do AI-ja za banke." },
     { href: "/certificates/", title: "Sertifikati", body: "{total} završenih, i šta sledi." },
   ],
@@ -607,7 +631,7 @@ const sr: Content = {
       eyebrow: "Rad",
       title: "Rezultati, a ne",
       accent: "puka isporuka.",
-      intro: "Dve stvari koje sam isporučio bankama — prebaci svaku između „pre“ i „posle“.",
+      intro: "Tri stvari koje sam uradio za banke: dve isporučene funkcionalnosti i kako banku dovodim do go-live-a.",
     },
     labels: {
       tabs: "Studije slučaja",
@@ -643,6 +667,28 @@ const sr: Content = {
         { label: "Analitičar pregleda", detail: "Procena ostaje na ljudima" },
       ],
       manualSteps: ["Analitičar čita izveštaje i kartice", "Analitičar kuca brojke u Excel"],
+    },
+    onboarding: {
+      tab: "Uvođenje banke",
+      problem:
+        "Svaka nova banka donosi svoje podatke, sisteme i ljude. Migracija podataka, integracije sa sistemima banke i to da korisnici zaista prihvate proizvod — tu se onboarding najčešće uspori.",
+      approach:
+        "Onboarding vodim od početka do kraja i učinio sam ga ponovljivim: šabloni konfiguracije, kraći UAT i train-the-trainer obuke za administratore i ključne korisnike banke, ponovljene koliko god puta banci treba. Tako sam 4+ banke doveo od potpisanog ugovora do go-live-a, svaku za 1–3 meseca.",
+      title: "Od potpisanog ugovora do go-live-a",
+      hard: "Teži deo",
+      phases: [
+        { label: "Ugovor potpisan", detail: "Obim dogovoren sa bankom" },
+        { label: "Konfiguracija", detail: "Proizvod podešen za procese banke", fix: "Šabloni konfiguracije" },
+        { label: "Migracija podataka i integracije", detail: "Podaci banke preneti, sistemi povezani", hard: true },
+        { label: "UAT", detail: "Korisnici banke testiraju pre puštanja", fix: "Kraći UAT" },
+        { label: "Obuka i prihvatanje", detail: "Obučeni administratori i ključni korisnici", hard: true, fix: "Train-the-trainer, ponovljeno po potrebi" },
+        { label: "Go-live", detail: "Posle toga vodim eskalacije" },
+      ],
+      stats: [
+        { value: "4+", label: "banke uvedene u produkciju" },
+        { value: "1–3", label: "meseca od ugovora do go-live-a" },
+        { value: "1–2", label: "dodatna modula posle go-live-a" },
+      ],
     },
     how: {
       title: "Kako radim: dva ciklusa koja se stalno vrte.",

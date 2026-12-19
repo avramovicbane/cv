@@ -197,11 +197,72 @@ function AnalysisPanel() {
   );
 }
 
+function OnboardingPanel() {
+  const { t } = useT();
+  const cs = t.work.onboarding;
+
+  return (
+    <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
+      <Story problem={cs.problem} approach={cs.approach} />
+
+      <div className="rounded-2xl border border-line bg-bg p-5 sm:p-6">
+        <p className="text-sm text-muted">{cs.title}</p>
+
+        <ol className="relative mt-5 space-y-2.5">
+          <span aria-hidden className="absolute top-4 bottom-4 left-[15px] w-px bg-line" />
+          {cs.phases.map((p, i) => {
+            const last = i === cs.phases.length - 1;
+            return (
+              <li key={p.label} className="relative flex items-start gap-4">
+                <span
+                  className={`relative z-10 mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-xs font-semibold ${
+                    last ? "border-good bg-good text-surface" : "border-line bg-surface text-muted"
+                  }`}
+                >
+                  {i + 1}
+                </span>
+                <div className="flex-1 rounded-xl border border-line px-4 py-2.5">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                    <p className="text-sm font-medium text-ink">{p.label}</p>
+                    {p.hard && (
+                      <span className="rounded-full border border-accent/40 px-2 py-0.5 text-[10px] font-semibold tracking-wide text-accent-ink uppercase">
+                        {cs.hard}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-xs text-muted">{p.detail}</p>
+                  {p.fix && (
+                    <p className="mt-1.5 inline-flex items-center gap-1 rounded-md bg-pop px-2 py-0.5 text-xs font-semibold text-on-pop">
+                      <Sparkles className="h-3 w-3" />
+                      {p.fix}
+                    </p>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+
+        <dl className="mt-6 grid grid-cols-3 gap-3 border-t border-line pt-5">
+          {cs.stats.map((s) => (
+            <div key={s.label}>
+              <dt className="sr-only">{s.label}</dt>
+              <dd className="font-display text-2xl font-semibold tracking-tight text-ink tabular-nums sm:text-3xl">{s.value}</dd>
+              <dd className="mt-0.5 text-xs leading-snug text-muted">{s.label}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  );
+}
+
 export default function CaseStudies() {
   const { t } = useT();
   const tabs = [
     { key: "lending", label: t.work.lending.tab },
     { key: "analysis", label: t.work.analysis.tab },
+    { key: "onboarding", label: t.work.onboarding.tab },
   ] as const;
   const [tab, setTab] = useState<(typeof tabs)[number]["key"]>("lending");
 
@@ -230,7 +291,7 @@ export default function CaseStudies() {
       </div>
 
       <div key={tab} id={`panel-${tab}`} role="tabpanel" aria-labelledby={`tab-${tab}`} className="animate-slide-up">
-        {tab === "lending" ? <LendingPanel /> : <AnalysisPanel />}
+        {tab === "lending" ? <LendingPanel /> : tab === "analysis" ? <AnalysisPanel /> : <OnboardingPanel />}
       </div>
     </div>
   );
