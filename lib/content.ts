@@ -69,7 +69,7 @@ const en = {
       "I'm Bane. I own Selecta, an AI-powered CRM used by 4+ banks and 500+ active bank users — from the first demo to life after go-live.",
     ctaWork: "See my work",
     ctaContact: "Get in touch",
-    stamp: "PRODUCT OWNER ✦ AI FOR BANKS ✦ SAP ✦ BELGRADE ✦ ",
+    stamp: "PRODUCT OWNER ✦ AI FOR BANKS ✦ B2B SOFTWARE ✦ BELGRADE ✦ ",
   },
 
   card: {
@@ -95,7 +95,7 @@ const en = {
     "500+ active users",
     "SQL every day",
     "Claude Code",
-    "SAP PaPM",
+    "Train-the-trainer",
     "Scrum & Kanban",
     "Presales to go-live",
     "A release every 2 weeks",
@@ -140,7 +140,7 @@ const en = {
   whatIDo: {
     eyebrow: "What I do",
     items: [
-      { key: "demo", verb: "Demo it.", body: "I lead presales demos and take new banks all the way to go-live." },
+      { key: "demo", verb: "Demo it.", body: "I lead presales demos, train the banks' key users and take new banks all the way to go-live." },
       { key: "build", verb: "Build it.", body: "SQL, Bold BI and Claude Code — I prototype before engineers build." },
       { key: "ship", verb: "Ship it.", body: "I coach 3 Product Specialists and set priorities for 10+ engineers." },
       {
@@ -225,7 +225,7 @@ const en = {
         { step: "Demo", body: "I lead presales demos for prospective banks." },
         {
           step: "Onboard",
-          body: "Once a bank signs, I run onboarding, configure the product and write the functional and technical documentation.",
+          body: "Once a bank signs, I run onboarding, configure the product, train its primary admins and key users, and write the functional and technical documentation.",
         },
         { step: "UAT", body: "I run UAT with the bank's users before go-live." },
         { step: "Go-live", body: "Contract to go-live in 1–3 months." },
@@ -271,7 +271,7 @@ const en = {
         period: "2026 — now",
         current: true,
         summary:
-          "I own the roadmap, backlog and success metrics of an AI-powered CRM used by 4+ banks and 500+ active users. I lead 3 Product Specialists, set priorities for 10+ engineers shipping every two weeks, build parts of the product myself, and work closely with the Director of Product on direction and trade-offs.",
+          "I own the roadmap, backlog and success metrics of an AI-powered CRM used by 4+ banks and 500+ active users. I lead 3 Product Specialists, set priorities for 10+ engineers shipping every two weeks, build parts of the product myself, run train-the-trainer sessions for the banks' admins and key users, and work closely with the Director of Product on direction and trade-offs.",
       },
       {
         version: "v6.0",
@@ -284,11 +284,11 @@ const en = {
       },
       {
         version: "v5.0",
-        role: "Product Owner — SAP PaPM",
+        role: "Product Owner & Scrum Master — SAP PaPM",
         org: "msg global solutions",
         period: "2023 — 2024",
         summary:
-          "Product Owner on 2 client implementations of the SAP Sustainability Control Tower (SCT) starter pack. Presented product direction and progress to project superiors and drove PaPM adoption across 100+ enterprise stakeholders.",
+          "Product Owner on 2 client implementations of the SAP Sustainability Control Tower (SCT) starter pack, and Scrum Master for the team. Built proofs of concept and business cases, presented product direction and progress to project superiors and drove PaPM adoption across 100+ enterprise stakeholders.",
       },
       {
         version: "v4.0",
@@ -296,7 +296,7 @@ const en = {
         org: "msg global solutions",
         period: "2022 — 2023",
         summary:
-          "Onboarding phase at msg: worked as a PaPM consultant on SAP implementations. Promoted to Product Owner within six months.",
+          "Onboarding phase at msg: worked as a PaPM consultant on SAP implementations, before moving into the Product Owner role.",
       },
       {
         version: "v3.0",
@@ -319,7 +319,7 @@ const en = {
         role: "Teaching Associate",
         org: "University of Belgrade (FON)",
         period: "2019 — 2021",
-        summary: "Taught e-business and web development; ran Node.js and 3D-modelling workshops.",
+        summary: "Taught web development and Node.js to 200+ students in a semester course, three sessions a week.",
       },
     ] as Release[],
     skills: [
@@ -331,6 +331,9 @@ const en = {
           "Prioritisation",
           "Discovery",
           "User stories & acceptance criteria",
+          "Requirements & process mapping",
+          "MVP & proofs of concept",
+          "Business cases",
           "Release planning",
           "KPI definition",
         ],
@@ -341,6 +344,7 @@ const en = {
           "Presales demos",
           "Onboarding",
           "UAT",
+          "Train-the-trainer",
           "Functional & technical documentation",
           "Client escalations",
           "Adoption",
@@ -352,12 +356,17 @@ const en = {
           "SQL (proficient)",
           "Bold BI",
           "Production data analysis",
+          "Product analytics",
           "Product configuration",
           "Document intelligence",
           "Claude Code",
           "Multi-step AI workflows with Claude",
           "MCP fundamentals",
         ],
+      },
+      {
+        category: "Banking domain",
+        items: ["Lending & credit workflows", "SME & retail banking", "CRM & campaigns"],
       },
       {
         category: "Agile",
@@ -370,8 +379,8 @@ const en = {
           "Cross-team dependencies",
         ],
       },
-      { category: "Tools", items: ["Jira", "Confluence", "Figma", "SAP PaPM", "MS Office"] },
-      { category: "Languages", items: ["Serbian — Native", "English — Full professional"] },
+      { category: "Tools", items: ["Jira (admin & user)", "Confluence", "Figma", "Excel", "SAP PaPM"] },
+      { category: "Languages", items: ["Serbian — Native", "English — Full professional", "German — Basic"] },
     ],
   },
 
@@ -483,7 +492,7 @@ const sr: Content = {
       "Ja sam Bane. Vodim Selectu, AI CRM koji koristi 4+ banke i 500+ aktivnih korisnika — od prvog demoa do života posle go-live-a.",
     ctaWork: "Pogledaj moj rad",
     ctaContact: "Javi se",
-    stamp: "PRODUCT OWNER ✦ AI ZA BANKE ✦ SAP ✦ BEOGRAD ✦ ",
+    stamp: "PRODUCT OWNER ✦ AI ZA BANKE ✦ B2B SOFTVER ✦ BEOGRAD ✦ ",
   },
 
   card: {
@@ -509,7 +518,7 @@ const sr: Content = {
     "500+ aktivnih korisnika",
     "SQL svakog dana",
     "Claude Code",
-    "SAP PaPM",
+    "Train-the-trainer",
     "Scrum i Kanban",
     "Od presalesa do go-live-a",
     "Izdanje na svake 2 nedelje",
@@ -557,7 +566,7 @@ const sr: Content = {
       {
         key: "demo",
         verb: "Prezentujem.",
-        body: "Vodim presales demo prezentacije i nove banke dovodim do go-live-a.",
+        body: "Vodim presales demo prezentacije, obučavam ključne korisnike banaka i nove banke dovodim do go-live-a.",
       },
       {
         key: "build",
@@ -650,7 +659,7 @@ const sr: Content = {
         { step: "Demo", body: "Vodim presales demo prezentacije za banke koje razmatraju proizvod." },
         {
           step: "Onboarding",
-          body: "Kada banka potpiše, vodim onboarding, konfigurišem proizvod i pišem funkcionalnu i tehničku dokumentaciju.",
+          body: "Kada banka potpiše, vodim onboarding, konfigurišem proizvod, obučavam glavne administratore i ključne korisnike i pišem funkcionalnu i tehničku dokumentaciju.",
         },
         { step: "UAT", body: "Sprovodim UAT sa korisnicima banke pre go-live-a." },
         { step: "Go-live", body: "Od ugovora do go-live-a za 1–3 meseca." },
@@ -696,7 +705,7 @@ const sr: Content = {
         period: "2026 — danas",
         current: true,
         summary:
-          "Odgovoran sam za roadmap, backlog i metrike uspeha AI CRM-a koji koristi 4+ banke i 500+ aktivnih korisnika. Vodim 3 Product Specialista, određujem prioritete za 10+ inženjera koji isporučuju na svake dve nedelje, deo proizvoda pravim sam i blisko sarađujem sa direktorom proizvoda oko pravca i kompromisa.",
+          "Odgovoran sam za roadmap, backlog i metrike uspeha AI CRM-a koji koristi 4+ banke i 500+ aktivnih korisnika. Vodim 3 Product Specialista, određujem prioritete za 10+ inženjera koji isporučuju na svake dve nedelje, deo proizvoda pravim sam, održavam train-the-trainer obuke za administratore i ključne korisnike banaka i blisko sarađujem sa direktorom proizvoda oko pravca i kompromisa.",
       },
       {
         version: "v6.0",
@@ -709,11 +718,11 @@ const sr: Content = {
       },
       {
         version: "v5.0",
-        role: "Product Owner — SAP PaPM",
+        role: "Product Owner & Scrum Master — SAP PaPM",
         org: "msg global solutions",
         period: "2023 — 2024",
         summary:
-          "Product Owner na 2 klijentske implementacije SAP Sustainability Control Tower (SCT) starter paketa. Predstavljao pravac i napredak proizvoda rukovodstvu projekta i vodio usvajanje PaPM-a među 100+ enterprise stejkholdera.",
+          "Product Owner na 2 klijentske implementacije SAP Sustainability Control Tower (SCT) starter paketa, ujedno i Scrum Master tima. Pravio proof of concept-e i poslovne slučajeve (business cases), predstavljao pravac i napredak proizvoda rukovodstvu projekta i vodio usvajanje PaPM-a među 100+ enterprise stejkholdera.",
       },
       {
         version: "v4.0",
@@ -721,7 +730,7 @@ const sr: Content = {
         org: "msg global solutions",
         period: "2022 — 2023",
         summary:
-          "Uvodna faza u msg-u: radio kao PaPM konsultant na SAP implementacijama. Unapređen u Product Ownera za šest meseci.",
+          "Uvodna faza u msg-u: radio kao PaPM konsultant na SAP implementacijama, pre prelaska u ulogu Product Ownera.",
       },
       {
         version: "v3.0",
@@ -745,7 +754,7 @@ const sr: Content = {
         role: "Saradnik u nastavi",
         org: "Univerzitet u Beogradu (FON)",
         period: "2019 — 2021",
-        summary: "Predavao elektronsko poslovanje i web razvoj; vodio Node.js i radionice 3D modelovanja.",
+        summary: "Predavao web razvoj i Node.js za 200+ studenata u okviru jednosemestralnog predmeta, tri termina nedeljno.",
       },
     ],
     skills: [
@@ -757,6 +766,9 @@ const sr: Content = {
           "Prioritizacija",
           "Discovery",
           "User stories i kriterijumi prihvatanja",
+          "Zahtevi i mapiranje procesa",
+          "MVP i proof of concept",
+          "Poslovni slučajevi (business cases)",
           "Planiranje izdanja",
           "Definisanje KPI-jeva",
         ],
@@ -767,6 +779,7 @@ const sr: Content = {
           "Presales demo prezentacije",
           "Onboarding",
           "UAT",
+          "Train-the-trainer obuke",
           "Funkcionalna i tehnička dokumentacija",
           "Eskalacije klijenata",
           "Usvajanje proizvoda",
@@ -778,12 +791,17 @@ const sr: Content = {
           "SQL (napredno)",
           "Bold BI",
           "Analiza produkcionih podataka",
+          "Analitika proizvoda",
           "Konfiguracija proizvoda",
           "Document intelligence",
           "Claude Code",
           "Višekoračni AI tokovi sa Claude-om",
           "Osnove MCP-a",
         ],
+      },
+      {
+        category: "Bankarski domen",
+        items: ["Kreditni procesi", "SME i retail bankarstvo", "CRM i kampanje"],
       },
       {
         category: "Agile",
@@ -796,8 +814,8 @@ const sr: Content = {
           "Zavisnosti između timova",
         ],
       },
-      { category: "Alati", items: ["Jira", "Confluence", "Figma", "SAP PaPM", "MS Office"] },
-      { category: "Jezici", items: ["Srpski — maternji", "Engleski — puno profesionalno znanje"] },
+      { category: "Alati", items: ["Jira (admin i korisnik)", "Confluence", "Figma", "Excel", "SAP PaPM"] },
+      { category: "Jezici", items: ["Srpski — maternji", "Engleski — puno profesionalno znanje", "Nemački — osnovni"] },
     ],
   },
 
