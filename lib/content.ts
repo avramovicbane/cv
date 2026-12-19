@@ -231,7 +231,7 @@ const en = {
       stats: [
         { value: "4+", label: "banks taken live" },
         { value: "1–3", label: "months, contract to go-live" },
-        { value: "1–2", label: "more modules added after go-live" },
+        { value: "4 of 6", label: "banks added more modules after go-live" },
       ] as OnbStat[],
     },
     how: {
@@ -687,7 +687,7 @@ const sr: Content = {
       stats: [
         { value: "4+", label: "banke uvedene u produkciju" },
         { value: "1–3", label: "meseca od ugovora do go-live-a" },
-        { value: "1–2", label: "dodatna modula posle go-live-a" },
+        { value: "4 od 6", label: "banaka dodalo module posle go-live-a" },
       ],
     },
     how: {
