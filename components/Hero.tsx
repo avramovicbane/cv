@@ -13,7 +13,7 @@ export default function Hero() {
   const { hero } = t;
 
   return (
-    <section id="top" className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+    <section id="top" className="relative overflow-hidden pt-24 pb-14 sm:pt-28 sm:pb-16">
       <div aria-hidden className="dot-bg pointer-events-none absolute inset-0" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
@@ -28,14 +28,14 @@ export default function Hero() {
           </Reveal>
 
           <Reveal immediate delay={80}>
-            <h1 className="mt-6 font-display text-[2.6rem] leading-[1.04] font-semibold tracking-tight text-balance text-ink sm:text-6xl lg:text-7xl">
+            <h1 className="mt-5 font-display text-[2.6rem] leading-[1.04] font-semibold tracking-tight text-balance text-ink sm:text-6xl lg:text-[4.25rem]">
               {hero.headlineStart}{" "}
               <span className="marker font-serif font-normal italic">{hero.headlineAccent}</span>
             </h1>
           </Reveal>
 
           <Reveal immediate delay={160}>
-            <p className="mt-7 max-w-xl text-base leading-relaxed text-pretty text-ink-2 sm:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-pretty text-ink-2 sm:text-lg">
               {hero.intro}
             </p>
           </Reveal>

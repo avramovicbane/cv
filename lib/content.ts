@@ -30,7 +30,7 @@ const en = {
     roleDetail: "AI products for financial services",
     location: "Belgrade, Serbia",
     description:
-      "Product Owner building AI-powered software for banks. I own Selecta, an AI-powered CRM used by 4+ banks and 500+ active bank users.",
+      "Product Owner for AI-powered banking software. I own Selecta, an AI CRM used by 4+ banks and 500+ active users, from presales demo and onboarding to life after go-live.",
     pages: {
       work: {
         title: "Work",
@@ -129,10 +129,10 @@ const en = {
       },
       {
         prefix: "",
-        value: 14,
-        suffix: "",
-        label: "days between releases",
-        detail: "With 10+ engineers and 3 Product Specialists whose priorities I set.",
+        value: 10,
+        suffix: "+",
+        label: "train-the-trainer sessions",
+        detail: "For banks' primary admins and key users, who pass the knowledge on. No client complaints so far.",
       },
     ] as Stat[],
   },
@@ -392,9 +392,9 @@ const en = {
       intro: "What I've finished, what I'm on now, and what's next. Click a certificate to open it.",
     },
     roadmap: [
-      { stage: "Now", title: "Product Management courses", provider: "IBM & SkillUp · Coursera · 3 courses done" },
-      { stage: "Next", title: "AI Product Management", provider: "Duke University · Coursera" },
-      { stage: "Later", title: "Analytics & Experimentation", provider: "Amplitude Academy" },
+      { stage: "Now", title: "IBM AI Product Manager Professional Certificate", provider: "IBM & SkillUp · Coursera · 3 of 10 courses done" },
+      { stage: "Next", title: "Product analytics & A/B testing", provider: "Amplitude Academy" },
+      { stage: "Later", title: "Salesforce Administrator", provider: "Trailhead · already started" },
     ],
     all: "All",
     categories: {
@@ -453,7 +453,7 @@ const sr: Content = {
     roleDetail: "AI proizvodi za finansijske usluge",
     location: "Beograd, Srbija",
     description:
-      "Product Owner koji gradi AI softver za banke. Vodim Selectu, AI CRM koji koristi 4+ banke i 500+ aktivnih korisnika.",
+      "Product Owner za AI softver za banke. Vodim Selectu, AI CRM koji koristi 4+ banke i 500+ aktivnih korisnika, od presales demoa i onboardinga do života posle go-live-a.",
     pages: {
       work: {
         title: "Rad",
@@ -552,10 +552,10 @@ const sr: Content = {
       },
       {
         prefix: "",
-        value: 14,
-        suffix: "",
-        label: "dana između izdanja",
-        detail: "Uz 10+ inženjera i 3 Product Specialista kojima određujem prioritete.",
+        value: 10,
+        suffix: "+",
+        label: "train-the-trainer obuka",
+        detail: "Za glavne administratore i ključne korisnike banaka, koji znanje prenose dalje. Bez ijedne žalbe klijenata.",
       },
     ],
   },
@@ -827,9 +827,9 @@ const sr: Content = {
       intro: "Šta sam završio, na čemu sam sada i šta sledi. Klikni na sertifikat da ga otvoriš.",
     },
     roadmap: [
-      { stage: "Sada", title: "Kursevi iz Product Managementa", provider: "IBM i SkillUp · Coursera · 3 kursa završena" },
-      { stage: "Sledeće", title: "AI Product Management", provider: "Duke University · Coursera" },
-      { stage: "Kasnije", title: "Analytics & Experimentation", provider: "Amplitude Academy" },
+      { stage: "Sada", title: "IBM AI Product Manager Professional Certificate", provider: "IBM i SkillUp · Coursera · 3 od 10 kurseva završeno" },
+      { stage: "Sledeće", title: "Analitika proizvoda i A/B testiranje", provider: "Amplitude Academy" },
+      { stage: "Kasnije", title: "Salesforce Administrator", provider: "Trailhead · već započeto" },
     ],
     all: "Svi",
     categories: {
